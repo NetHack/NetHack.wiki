@@ -1,0 +1,36 @@
+# Overview
+
+With NetHack 3.6.3 we are introducing a Windows Store based release of NetHack.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
+
+## Environment Variables
+
+There are several environment variable that are used to help determine the directory paths.
+
+* NETHACKDIR - optionally defined by user
+* HACKDIR - optionally defined by user and only used if NETHACKDIR is not defined
+* USERNAME - set by the system, example "Bob"
+* SYSTEMDRIVE - set by the system, typically "C:"
+* USERPROFILE - %SYSTEMDRIVE%\Users\%USERNAME%, example "C:\User\Bob"
+* ALLUSERPROFILE - %SYSTEMDRIVE%\ProgramData, example "C:\ProgramData"
+
+## Known Locations
+
+There are several known locations that are used as part of determining the set of directory paths NetHack will use.
+
+* EXECUTABLE_PATH - the directory that holds the executable
+* PROFILE_PATH - %USERPROFILE%\NetHack
+* USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack, example "C:\User\Bob\AppData\Local\NetHack"
+* GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack, example "C:\ProgramData\NetHack"
+* HACK_PATH - NETHACKDIR if defined otherwise HACKDIR if defined otherwise EXECUTABLE_PATH
+
+## Default directory paths
+
+LEVELDIR - USER_DATA_PATH
+SAVEDIR - USER_DATA_PATH
+BONESDIR - GLOBAL_DATA_PATH
+DATADIR - EXECUTABLE_PATH
+SCOREDIR - GLOBAL_DATA_PATH
+LOCKDIR - GLOBAL_DATA_PATH
+CONFIGDIR - PROFILE_PATH 
+HACKDIR - HACK_PATH 
+TROUBLEDIR - HACK_PATH

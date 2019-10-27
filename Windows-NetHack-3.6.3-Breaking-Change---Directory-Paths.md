@@ -15,7 +15,7 @@ There are several environment variable that are used to help determine the direc
 
 ## Known Locations
 
-There are several known locations that are used as part of determining the set of directory paths NetHack will use.
+There are several known locations that are used as part of determining the set of default directory paths NetHack will use.
 
 * EXECUTABLE_PATH - the directory that holds the executable
 * PROFILE_PATH - %USERPROFILE%\NetHack
@@ -24,6 +24,8 @@ There are several known locations that are used as part of determining the set o
 * HACK_PATH - NETHACKDIR if defined otherwise HACKDIR if defined otherwise EXECUTABLE_PATH
 
 ## Default directory paths
+
+The following are the default values set for the various directory paths defined by the game.  These default values can be changed (please see the NetHack documentation for more details on how to override these default values).
 
 * LEVELDIR - USER_DATA_PATH
 * SAVEDIR - USER_DATA_PATH

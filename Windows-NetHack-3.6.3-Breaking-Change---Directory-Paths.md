@@ -1,6 +1,6 @@
 # Overview
 
-With NetHack 3.6.3 we are introducing a Windows Store based release of NetHack.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
+With the up coming release of NetHack 3.6.3 we are introducing a Windows Store based release of NetHack.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
 
 ## Environment Variables
 
@@ -22,12 +22,12 @@ There are several known locations that are used as part of determining the set o
 * PROFILE_PATH - %USERPROFILE%\NetHack
 * USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack, example "C:\User\Bob\AppData\Local\NetHack"
 * GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack, example "C:\ProgramData\NetHack"
-* HACK_PATH - NETHACKDIR if defined otherwise HACKDIR if defined otherwise EXECUTABLE_PATH
-* SYSCONF_PATH - COMMONPROGRAMFILES\NetHack if folder exists otherwise HACK_PATH
+* HACK_PATH - use NETHACKDIR if defined, use HACKDIR if defined, otherwise use PROFILE_PATH
+* SYSCONF_PATH - use COMMONPROGRAMFILES\NetHack if folder exists, otherwise use HACK_PATH
 
 ## Default directory paths
 
-The following are the default values set for the various directory paths defined by the game.  These default values can be changed (please see the NetHack documentation for more details on how to override these default values).
+The following are the default values set for the various directory paths defined by the game.  Some of these values can be changed (please see the NetHack documentation for more details on how to override these default values) via the configuration files.
 
 * LEVELDIR - USER_DATA_PATH
 * SAVEDIR - USER_DATA_PATH
@@ -39,3 +39,29 @@ The following are the default values set for the various directory paths defined
 * HACKDIR - HACK_PATH 
 * TROUBLEDIR - HACK_PATH
 * SYSCONFDIR - SYSCONF_PATH
+
+## Updated files
+
+On launch, NetHack will update the following files if the application package files (those found along side the executable) are newer.
+
+* HACKDIR\Guidebook.txt
+* HACKDIR\opthelp
+
+## Templates
+
+On launch, NetHack will update a set of templates that the user may want to use as a starting point for their configuration.
+
+* CONFIGDIR\defaults.tmp - template file for defaults.nh
+* HACKDIR\symbols.tmp - template file for symbols
+* SYSCONFDIR\sysconf.tmp - template for sysconf
+
+## Required Files
+
+On launch, NetHack will copy any missing required files from its application package files (those files found
+alongside the executable).  The following are the required files.
+
+* CONFIGDIR\defaults.nh
+* SYSCONFDIR\sysconf
+* HACKDIR\symbols
+
+

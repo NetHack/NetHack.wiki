@@ -1,13 +1,13 @@
-# Privacy policy
+# NetHack Beta Privacy policy
 
 This Privacy Policy explains our policy regarding the collection of
-personally identifiable information by the NetHack application as
+personally identifiable information by the **NetHack Beta** application as
 provided by the Windows Store.
 
 As we update the application, this policy may change.  If we decide to change
 this policy, we will update this page and update the Privacy Policy modification date below.
 
-The application does not collect and provide to us any personally identifiable information.
+The application does not collect nor provide to us any personally identifiable information.
 
 This policy was last modified 10/27/2019.
 

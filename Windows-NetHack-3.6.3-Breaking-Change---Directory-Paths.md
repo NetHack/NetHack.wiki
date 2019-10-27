@@ -12,6 +12,7 @@ There are several environment variable that are used to help determine the direc
 * SYSTEMDRIVE - set by the system, typically "C:"
 * USERPROFILE - %SYSTEMDRIVE%\Users\%USERNAME%, example "C:\User\Bob"
 * ALLUSERPROFILE - %SYSTEMDRIVE%\ProgramData, example "C:\ProgramData"
+* COMMONPROGRAMFILES - %SYSTEMDRIVE%\Program Files\Common Files, example "C:\Program Files\Common Files"
 
 ## Known Locations
 
@@ -22,6 +23,7 @@ There are several known locations that are used as part of determining the set o
 * USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack, example "C:\User\Bob\AppData\Local\NetHack"
 * GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack, example "C:\ProgramData\NetHack"
 * HACK_PATH - NETHACKDIR if defined otherwise HACKDIR if defined otherwise EXECUTABLE_PATH
+* SYSCONF_PATH - COMMONPROGRAMFILES\NetHack if folder exists otherwise HACK_PATH
 
 ## Default directory paths
 
@@ -36,3 +38,4 @@ The following are the default values set for the various directory paths defined
 * CONFIGDIR - PROFILE_PATH 
 * HACKDIR - HACK_PATH 
 * TROUBLEDIR - HACK_PATH
+* SYSCONFDIR - SYSCONF_PATH

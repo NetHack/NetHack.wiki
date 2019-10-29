@@ -23,7 +23,7 @@ There are several known locations that are used as part of determining the set o
 * USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack\3.6, example "C:\User\Bob\AppData\Local\NetHack\3.6"
 * GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack, example "C:\ProgramData\NetHack\3.6"
 * HACK_PATH - use NETHACKDIR if defined, use HACKDIR if defined, otherwise use PROFILE_PATH
-* SYSCONF_PATH - use COMMONPROGRAMFILES\NetHack if folder exists, otherwise use HACK_PATH
+* SYSCONF_PATH - use COMMONPROGRAMFILES\NetHack\3.6 if folder exists, otherwise use HACK_PATH
 
 ## Default directory paths
 

@@ -19,9 +19,9 @@ There are several environment variable that are used to help determine the direc
 There are several known locations that are used as part of determining the set of default directory paths NetHack will use.
 
 * EXECUTABLE_PATH - the directory that holds the executable
-* PROFILE_PATH - %USERPROFILE%\NetHack
-* USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack, example "C:\User\Bob\AppData\Local\NetHack"
-* GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack, example "C:\ProgramData\NetHack"
+* PROFILE_PATH - %USERPROFILE%\NetHack\3.6
+* USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack\3.6, example "C:\User\Bob\AppData\Local\NetHack\3.6"
+* GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack, example "C:\ProgramData\NetHack\3.6"
 * HACK_PATH - use NETHACKDIR if defined, use HACKDIR if defined, otherwise use PROFILE_PATH
 * SYSCONF_PATH - use COMMONPROGRAMFILES\NetHack if folder exists, otherwise use HACK_PATH
 

@@ -8,3 +8,4 @@ Here are the steps we use to build the Windows release package
 6. ```nhsetup.bat```
 7. ```cd ..\..\src```
 8. ```nmake install```
+

@@ -52,9 +52,9 @@ Proposed Changes:
 
 ## HACKDIR
 
-The HACKDIR directory path is used to find the "symbols" file.  This path defaults to VERSIONED_PROFILE_PATH.  
+The HACKDIR directory path is used to store "Guidebookt.txt" and "opthelp".  This path defaults to VERSIONED_PROFILE_PATH.  
 
-Upon game launch, the game will copy the latest "Guidebook.txt", "opthelp" and "symbols.template" files to this directory for the player's use.
+Upon game launch, the game will copy the latest "Guidebook.txt", "opthelp" files to this directory for the player's use.
 
 ## SAVEDIR
 
@@ -84,17 +84,11 @@ The TROUBLEDIR directory path is used by NetHack to write diagnostics to a file 
 
 The DATDIR directory path is used to find the various data files the game needs.  This path is set to EXECUTABLE_PATH and can not be changed.
 
-# Environment variables
+# Environment variable option parsing
 
-Upon game launch, NetHack will parse any options specified either by an environment variable.  This allows the player to override all the directory paths with the exception of SYSCONFDIR.
+Upon game launch, NetHack will parse any options specified by the NETHACKOPTIONS environment variable.  If the NETHACKOPTIONS environment variable is not defined, NetHack will also attempt to parse any options specified by the HACKOPTIONS environment variable.  This allows the player to override all the directory paths with the exception of SYSCONFDIR and DATADIR.
 
-# Directory Overrides by .nethackrc
+# Directory Overrides
 
-If the player has provided the .nethackrc configuration file, the player may override all directory paths except SYSCONFDIR.
-
-Proposed changes to this behavior:
-*  Do not allow the CONFIGDIR path to be changed.  Since we are parsing the config file, we should not allow changing its path.
-* Do not allow the HACKDIR path to be changed.  Since we are parsing the config file which may require opening the symbols file, don't allow the HACKDIR path to be changed which is used to find the symbols file.
-* Do not allow the TROUBLEDIR path to be changed.  Since we may encounter trouble during early game initialization, we should not be changing where we may store trouble diagnostics.
-
+The SYSCONFDIR and DATADIR can not be over-ridden.  TROUBLEDIR and CONFIGDIR can only be over-ridden within the "sysconf" file or by NETHACKOPTIONS environment variable.  All other directory paths can be over-riden by the "sysconf" file, by NETHACKOPTIONS environment variable or by .nethackrc file.
 

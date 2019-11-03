@@ -37,21 +37,24 @@ Also upon launch, the game will write a default "sysconf" file to this directory
 
 ## CONFIGDIR
 
-The CONFIGDIR directory path is used to find the ".nethackrc" file.  This path defaults to PROFILE_PATH.
+The CONFIGDIR directory path is used to find the ".nethackrc" and "symbols" files.  This path defaults to PROFILE_PATH.
 
-Upon game launch, the game will store the file ".nethackrc.template" in this directory.  This file is an example configuration file the player may copy from.
+Upon game launch, the game will store the file ".nethackrc.template" and "symbols.template" in this directory.  These files are example files the player may copy from.
 
-Also upon launch, the game will write a default ".nethackrc" file in this directory if one does not exist.
+Also upon launch, the game will write a default ".nethackrc" and "symbols" file in this directory if they do not exist.
+
+Also upon game launch, the game will replace the current "symbols" file with the latest "symbols.template" file if the template file is newer.  If the game replaces the "symbols" file, it will save a copy of the original "symbols" file to "symbols.save" in CONFIGDIR.
 
 We expect the player to use the same configuration files across various versions of the game.
+
+Proposed Changes:
+* We currently are silent when performing the update to the symbols file.  We should at least tell the use that we replaced the symbols file and have saved off a copy of the original to "symbols.save".
 
 ## HACKDIR
 
 The HACKDIR directory path is used to find the "symbols" file.  This path defaults to VERSIONED_PROFILE_PATH.  
 
 Upon game launch, the game will provide the latest "Guidebook.txt", "opthelp" and "symbols.template" file for the player's use.
-
-Also upon game launch, the game will also write a default "symbols" file in this directory if one does not exist or it will replace the "symbols" file with the latest "symbols.template" file if the "symbols.template" file is newer.
 
 ## SAVEDIR
 

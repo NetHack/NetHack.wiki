@@ -51,16 +51,16 @@ On launch, NetHack will update the following files if the application package fi
 
 On launch, NetHack will update a set of templates that the user may want to use as a starting point for their configuration.
 
-* CONFIGDIR\defaults.tmp - template file for defaults.nh
-* HACKDIR\symbols.tmp - template file for symbols
-* SYSCONFDIR\sysconf.tmp - template for sysconf
+* CONFIGDIR\.nethackrc.template - template file for .nethackrc
+* HACKDIR\symbols.template - template file for symbols
+* SYSCONFDIR\sysconf.template - template for sysconf
 
 ## Required Files
 
 On launch, NetHack will copy any missing required files from its application package files (those files found
 alongside the executable).  The following are the required files.
 
-* CONFIGDIR\defaults.nh
+* CONFIGDIR\.nethackrc
 * SYSCONFDIR\sysconf
 * HACKDIR\symbols
 

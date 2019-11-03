@@ -19,6 +19,7 @@ There are several known locations that are used as part of determining the set o
 
 * EXECUTABLE_PATH - the directory that holds the executable
 * PROFILE_PATH - %USERPROFILE%\NetHack, example "C:\User\Bob\NetHack"
+* VERSIONED_PROFILE_PATH - %USERPROFILE%\NetHack, example "C:\User\Bob\NetHack\3.6"
 * USER_DATA_PATH - %USERPROFILE%\AppData\Local\NetHack\3.6, example "C:\User\Bob\AppData\Local\NetHack\3.6"
 * GLOBAL_DATA_PATH - %ALLUSERPROFILE%\NetHack\3.6, example "C:\ProgramData\NetHack\3.6"
 
@@ -42,9 +43,11 @@ Upon game launch, the game will store the file ".nethackrc.template" in this dir
 
 Also upon launch, the game will write a default ".nethackrc" file in this directory if one does not exist.
 
+We expect the player to use the same configuration files across various versions of the game.
+
 ## HACKDIR
 
-The HACKDIR directory path is used to find the "symbols" file.  This path defaults to PROFILE_PATH.  
+The HACKDIR directory path is used to find the "symbols" file.  This path defaults to VERSIONED_PROFILE_PATH.  
 
 Upon game launch, the game will provide the latest "Guidebook.txt", "opthelp" and "symbols.template" file for the player's use.
 

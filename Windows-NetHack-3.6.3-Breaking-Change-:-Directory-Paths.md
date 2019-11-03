@@ -78,7 +78,7 @@ The LOCKDIR directory path is used internally by NetHack during game play to hel
 
 ## TROUBLEDIR
 
-The TROUBLEDIR directory path is used by NetHack to write diagnostics to a file named "paniclog".  This file contains information about trouble the game was having during game play.  If the game crashes due to a "panic", the reason for the  panic will be saved to this file.  The TROUBLDIR path defaults to PROFILE_PATH.
+The TROUBLEDIR directory path is used by NetHack to write diagnostics to a file named "paniclog".  This file contains information about trouble the game was having during game play.  If the game crashes due to a "panic", the reason for the  panic will be saved to this file.  The TROUBLDIR path defaults to VERSIONED_PROFILE_PATH.
 
 ## DATADIR
 

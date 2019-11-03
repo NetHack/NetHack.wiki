@@ -52,5 +52,12 @@ pdflatex Guidebook.tex
 
 To build the Guidebook.txt run the following command within the NetHack/doc directory:
 ```
-cat Guidebook.mn | makedefs --grep --input - --output - | tbl tmac.n - | nroff -c -Tascii | col -bx
+make Guidebook.txt
+```
+
+# Copying files to Windows
+
+Your windows file system drives are mounted at ```/mnt``` within the WSL environment allowing you to copy to/from your Windows file system.  For example, to copy ```Guidebook.pdf``` to ```c:/temp``` for viewing within Windows you can run:
+```
+cp Guidebook.pdf /mnt/c/temp/Guidebook.pdf
 ```

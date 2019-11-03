@@ -31,7 +31,7 @@ The game uses many directory paths in order to work with various files during ga
 
 The SYSCONFDIR directory path is used to find the "sysconf" file.  This path defaults to GLOBAL_DAT_PATH.
 
-Upon game launch, the game will store the file "sysconf.template" in this directory.  This file is an example configuration file that the player choose to copy from.
+Upon game launch, the game will store the file "sysconf.template" in this directory.  This file is an example configuration file that the player can copy from.
 
 Also upon launch, the game will write a default "sysconf" file to this directory if one does not exist.
 
@@ -54,7 +54,7 @@ Proposed Changes:
 
 The HACKDIR directory path is used to find the "symbols" file.  This path defaults to VERSIONED_PROFILE_PATH.  
 
-Upon game launch, the game will provide the latest "Guidebook.txt", "opthelp" and "symbols.template" file for the player's use.
+Upon game launch, the game will copy the latest "Guidebook.txt", "opthelp" and "symbols.template" files to this directory for the player's use.
 
 ## SAVEDIR
 

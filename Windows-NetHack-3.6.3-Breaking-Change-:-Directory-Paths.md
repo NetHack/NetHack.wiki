@@ -87,5 +87,11 @@ Upon game launch, NetHack will parse any options specified by the NETHACKOPTIONS
 
 # Directory Overrides
 
-The SYSCONFDIR and DATADIR can not be over-ridden.  TROUBLEDIR and CONFIGDIR can only be over-ridden within the "sysconf" file or by NETHACKOPTIONS environment variable.  All other directory paths can be over-riden by the "sysconf" file, by NETHACKOPTIONS environment variable or by .nethackrc file.
+Some of the directory paths can be changed.  Below we describe how they can be changed.
+
+SYSCONFDIR, DATADIR - can not be changed
+
+TROUBLEDIR, CONFIGDIR - can be modified using "sysconf" configuration file or "NETHACKOPTIONS" environment variable
+
+HACKDIR, SAVEDIR, BONESDIR, SCOREDIR, LOCKDIR - can be modified using "sysconf" and ".nethackrc" configuration files or "NETHACKOPTIONS" environment variable
 

@@ -1,6 +1,6 @@
 # Overview
 
-With the up coming release of NetHack 3.6.3 we are introducing a Windows Store based release of NetHack.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
+With the upcoming release of NetHack 3.6.3 we are introducing a Windows Store based release of NetHack.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
 
 # Environment Variables
 
@@ -11,7 +11,7 @@ There are several environment variable that are used to help determine the direc
 * USERPROFILE - %SYSTEMDRIVE%\Users\%USERNAME%, example "C:\User\Bob"
 * ALLUSERPROFILE - %SYSTEMDRIVE%\ProgramData, example "C:\ProgramData"
 
-NOTE: NetHack will no longer will use the windows system environment variables "NETHACKDIR" and "HACKDIR".  Below we will refer to the directory path HACKDIR.  This is a directory path name that NetHack uses and should not be confused with the windows system environment variable called "HACKDIR".  In previous versions of NetHack, the game would read the system environment variable "HACKDIR" in determining various directory paths.  This is no longer the case.
+NOTE: NetHack will no longer use the windows system environment variables "NETHACKDIR" and "HACKDIR".  Below we will refer to the directory path HACKDIR.  This is a directory path name that NetHack uses and should not be confused with the windows system environment variable called "HACKDIR".  In previous versions of NetHack, the game would read the system environment variable "HACKDIR" in determining various directory paths.  This is no longer the case.
 
 # Known Locations
 
@@ -45,7 +45,7 @@ Upon game launch, the game will store the file ".nethackrc.template" in this dir
 
 Also upon launch, the game will write a default ".nethackrc" file in this directory if it does not exist.
 
-We expect the player to use the same ".nmethackrc" files across various versions of the game.
+We expect the player to use the same ".nethackrc" files across various versions of the game.
 
 ## HACKDIR
 
@@ -89,7 +89,7 @@ Upon game launch, NetHack will parse any options specified by the NETHACKOPTIONS
 
 Some of the directory paths can be changed.  Below we describe how they can be changed.
 
-SYSCONFDIR, DATADIR - can not be changed
+SYSCONFDIR, DATADIR - cannot be changed
 
 TROUBLEDIR, CONFIGDIR - can be changed using "sysconf" configuration file or the "NETHACKOPTIONS" environment variable
 

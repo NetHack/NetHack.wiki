@@ -11,7 +11,7 @@ There are several environment variable that are used to help determine the direc
 * USERPROFILE - %SYSTEMDRIVE%\Users\%USERNAME%, example "C:\User\Bob"
 * ALLUSERPROFILE - %SYSTEMDRIVE%\ProgramData, example "C:\ProgramData"
 
-NOTE: Windows no longer will use the environment variables NETHACKDIR and HACKDIR.
+NOTE: NetHack will no longer will use the windows system environment variables "NETHACKDIR" and "HACKDIR".  Below we will refer to the directory path HACKDIR.  This is a directory path name that NetHack uses and should not be confused with the windows system environment variable called "HACKDIR".  In previous versions of NetHack, the game would read the system environment variable "HACKDIR" in determining various directory paths.  This is no longer the case.
 
 # Known Locations
 
@@ -29,26 +29,23 @@ The game uses many directory paths in order to work with various files during ga
 
 ## SYSCONFDIR
 
-The SYSCONFDIR directory path is used to find the "sysconf" file.  This path defaults to GLOBAL_DAT_PATH.
+The SYSCONFDIR directory path is used to find the "sysconf" and "symbols" files.  This path defaults to GLOBAL_DAT_PATH.
 
-Upon game launch, the game will store the file "sysconf.template" in this directory.  This file is an example configuration file that the player can copy from.
+Upon game launch, the game will store the file "sysconf.template" and "symbols.template" in this directory.  These files are example configuration files that the player can copy from.
 
-Also upon launch, the game will write a default "sysconf" file to this directory if one does not exist.
+Also upon launch, the game will write a default "sysconf" and "symbols" file to this directory if they do not exist.
+
+Also upon game launch, the game will attempt replace the current "symbols" file with the latest "symbols.template" file if the template file is newer.  The user will be prompted to ask whether the file should be replaced.  If the user says yes, the "symbols" file will be replaced and a copy of the original "symbols" file will be saved to "symbols.save" in SYSCONFDIR.  The user says no, the "symbols" file will remained unchanged but its modification date to avoid the user being prompted again.
 
 ## CONFIGDIR
 
-The CONFIGDIR directory path is used to find the ".nethackrc" and "symbols" files.  This path defaults to PROFILE_PATH.
+The CONFIGDIR directory path is used to find the ".nethackrc" file.  This path defaults to PROFILE_PATH.
 
-Upon game launch, the game will store the file ".nethackrc.template" and "symbols.template" in this directory.  These files are example files the player may copy from.
+Upon game launch, the game will store the file ".nethackrc.template" in this directory.  This file is an example file the player may copy from.
 
-Also upon launch, the game will write a default ".nethackrc" and "symbols" file in this directory if they do not exist.
+Also upon launch, the game will write a default ".nethackrc" file in this directory if it does not exist.
 
-Also upon game launch, the game will replace the current "symbols" file with the latest "symbols.template" file if the template file is newer.  If the game replaces the "symbols" file, it will save a copy of the original "symbols" file to "symbols.save" in CONFIGDIR.
-
-We expect the player to use the same configuration files across various versions of the game.
-
-Proposed Changes:
-* We currently are silent when performing the update to the symbols file.  We should at least tell the use that we replaced the symbols file and have saved off a copy of the original to "symbols.save".
+We expect the player to use the same ".nmethackrc" files across various versions of the game.
 
 ## HACKDIR
 

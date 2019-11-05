@@ -91,7 +91,7 @@ Some of the directory paths can be changed.  Below we describe how they can be c
 
 SYSCONFDIR, DATADIR - can not be changed
 
-TROUBLEDIR, CONFIGDIR - can be modified using "sysconf" configuration file or "NETHACKOPTIONS" environment variable
+TROUBLEDIR, CONFIGDIR - can be changed using "sysconf" configuration file or the "NETHACKOPTIONS" environment variable
 
-HACKDIR, SAVEDIR, BONESDIR, SCOREDIR, LOCKDIR - can be modified using "sysconf" and ".nethackrc" configuration files or "NETHACKOPTIONS" environment variable
+HACKDIR, SAVEDIR, BONESDIR, SCOREDIR, LOCKDIR - can be changed using "sysconf" or ".nethackrc" configuration files or changed using the "NETHACKOPTIONS" environment variable
 

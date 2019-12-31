@@ -1,6 +1,8 @@
 # Overview
 
-With the upcoming release of NetHack 3.6.3 we are introducing a Windows Store based release of NetHack.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
+If you've downloaded the Windows 3.6.4 binary, read this first: [file path and name changes](https://www.nethack.org/v364/bugmore/WinFilePaths.txt)
+
+A Windows Store based release of NetHack was introduced, starting with NetHack 3.6.3.  Due to limitations placed on Windows Store applications, we needed to revisit how we managed where NetHack accesses its various files and we have had to make several changes.  These changes are described below.
 
 # Environment Variables
 

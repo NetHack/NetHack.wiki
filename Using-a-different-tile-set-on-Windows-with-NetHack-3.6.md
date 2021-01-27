@@ -2,7 +2,7 @@ The following steps can be used to specify a different tile set for NetHack 3.6 
 
 You will need to obtain a bitmap file of the tile set authored for NetHack 3.6.  This file can be anywhere on your computer.  Below, we will assume the file is placed at ```c:\Users\bart\NetHack\tiles.bmp```.
 
-Locate your **.nethackrc** file that is being used by the game.  The folder path **.nethackrc** can be found by using the options command, **O**, scrolling to the end and looking at the string for **leveldir**.
+Locate your **.nethackrc** file that is being used by the game.  The folder path **.nethackrc** can be found in game by using the options command, **O**, scrolling to the end and looking at the string for **leveldir**.
 
 Edit the **.nethackrc** file and specify the full path to the tile bitmap file and the size of tiles.  To do so, add the following lines:
 ```

@@ -1,5 +1,3 @@
-# Steps
-
 The following steps can be used to specify a different tile set for NetHack 3.6 to use.
 
 You will need to obtain a bitmap file of the tile set authored for NetHack 3.6.  This file can be anywhere on your computer.  Below, we will assume the file is placed at ```c:\Users\bart\NetHack\tiles.bmp```.

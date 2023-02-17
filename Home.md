@@ -1,4 +1,4 @@
-**NetHack 3.6.7 was release on February 16, 2023**
+**NetHack 3.6.7 was released on February 16, 2023**
 
 Please visit [NetHack](https://www.nethack.org/) for more information about NetHack.
 

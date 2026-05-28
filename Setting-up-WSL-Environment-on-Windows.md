@@ -2,15 +2,15 @@
 
 The Windows Subsystem for Linux (WSL) environment allows you to setup a Linux build environment on Windows.  What follows are the instructions on how to install WSL and then use it to build the linux binaries and the Guildebook.pdf.
 
-# Installing WSL
+# Installing WSL2
 
-Follow the Microsoft provided [installation](https://docs.microsoft.com/en-us/windows/wsl/install-win10) guide for installing WSL.  The instructions that follow assume you have installed [Ubuntu 18.04 LTS](https://www.microsoft.com/store/apps/9N9TNGVNDL3Q) distro.
+Follow the Microsoft provided [installation](https://docs.microsoft.com/en-us/windows/wsl/install-win10) guide for installing WSL.  The instructions that follow assume you have installed [Ubuntu 25.04 LTS](https://www.microsoft.com/store/apps/9N9TNGVNDL3Q) distro.
 
-# Running WSL for the first time
+# Running WSL2 for the first time
 
 After installing the distro, you will want to update and install various packaged needed by the build.
 
-From within the WSL environment, run the following commands:
+From within the WSL2 environment, run the following commands:
 ```
 sudo apt update
 sudo apt upgrade

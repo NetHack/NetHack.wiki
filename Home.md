@@ -4,5 +4,5 @@ Please visit [NetHack](https://www.nethack.org/) for more information about NetH
 
 Please visit [NetHack Development Info](https://www.nethack.org/common/git.html) for more information about NetHack development.
 
-
+Please visit [Contributing Info](https://github.com/NetHack/NetHack#) for information on submitting pull requests or emailing patches.
 

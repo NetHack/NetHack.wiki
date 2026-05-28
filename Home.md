@@ -7,4 +7,4 @@ Please visit [NetHack Development Info](https://www.nethack.org/common/git.html)
 Please visit [Contributing Info](https://github.com/NetHack/NetHack?tab=contributing-ov-file) for information on submitting pull requests or emailing patches.
 
 
-[Feature Requests](https://github.com/NetHack/NetHack/wiki/Feature-Requests)
+[Feature Requests Received](https://github.com/NetHack/NetHack/wiki/Feature-Requests)

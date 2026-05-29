@@ -1,11 +1,11 @@
-## 146. ### Suggestion for Medusa
+## 146. Suggestion for Medusa
 [Xaleth](https://github.com/Xaleth)
  opened [on Oct 19, 2018](https://github.com/NetHack/NetHack/issues/146#issue-371942443)
 
 Since Medusa is said to be a Gorgon, she is a winged creature with venomous snakes crawling in her head. I don't think NetHack has that, so I suggest that there be water mocassins on her head and around her (she can be bald if water mocassins are genocided and the game produces a message saying "You have a strange feeling that Medusa doesn't look right." or something like that). Also she can be a flying creature like crows and/or ravens on the same level.
 https://github.com/NetHack/NetHack/issues/146
 
-## 208. ### autosave (and quit) each N turns.
+## 208. autosave (and quit) each N turns.
 [ostrosablin](https://github.com/ostrosablin)
 opened [on Aug 6, 2019](https://github.com/NetHack/NetHack/issues/208#issue-477273562)
 
@@ -14,7 +14,7 @@ I propose to add a new option with a parameter, such as:
 Probably, the most logical and simple way to implement this is as a countdown timer. When game is launched, autosave option value becomes a turn countdown until save-and-quit. Then, when turn countdown reaches 0 - game waits for a safe opportunity to save (that is, when game is not mid-turn and saving won't cancel an important prompt) and then automatically does save-and-quit. Such feature won't require any changes to save format and would be very useful.
 https://github.com/NetHack/NetHack/issues/208
 
-## 296. ### Wishable Non-Artifact Permalight
+## 296. Wishable Non-Artifact Permalight
 [Vivit-R](https://github.com/Vivit-R)
 opened [on Feb 4, 2020](https://github.com/NetHack/NetHack/issues/296#issue-560124619)
 
@@ -23,7 +23,7 @@ Currently, the only forms of permanent light are magic lamps and Sunsword. As a 
 IMO, SlashEM's magic candle is a very elegant solution. Perhaps add that?
 https://github.com/NetHack/NetHack/issues/296
 
-## 310. ### Add Weight column to inventory screen
+## 310. Add Weight column to inventory screen
 [koolraap](https://github.com/koolraap)
 opened [on Mar 1, 2020](https://github.com/NetHack/NetHack/issues/310#issue-573532920)
 
@@ -36,7 +36,7 @@ I'll make it optional, off by default. My lost code didn't account for hallucina
 Any thoughts?
 https://github.com/NetHack/NetHack/issues/310
 
-## 359. ### Rename the Scroll of Genocide to something else
+## 359. Rename the Scroll of Genocide to something else
 [webbedspace](https://github.com/webbedspace)
 opened [on Jun 11, 2020](https://github.com/NetHack/NetHack/issues/359#issue-637110008)
 
@@ -49,7 +49,7 @@ I (Leon Arnott) am not new to NetHack or its codebase, and have made very minor 
 Finally, I would like to pre-emptively respond to the anticipated response that NetHack is a game replete with criminal and disgusting acts presented humorously, juxtaposed with the player's own frequent comical demise. Yes, I am aware of the game's overall tone, but in my eyes if you can't see the vast chasm of weight and importance separating cannibalism, non-consensual sex, animal cruelty, and so forth from the act of genocide, then I deeply question your sincere motivation to developing and stewarding an entertainment product for humans.
 https://github.com/NetHack/NetHack/issues/359
 
-## 387. ### other most popular unique/artifact/relic items (often unnamed or multi-word names?)
+## 387. other most popular unique/artifact/relic items (often unnamed or multi-word names?)
 [dchmelik](https://github.com/dchmelik)
 opened [on Sep 7, 2020](https://github.com/NetHack/NetHack/issues/387#issue-694974183)
 
@@ -77,7 +77,7 @@ Here are some comments, top such search results (the Celtic/British one I read i
 Of course, if this is considered (otherwise, close ticket) it'd have to be without unbalancing NetHack, including without making artifacts more common, probably resulting in some people being disappointed about one or another individual (favourite/most-used) unique/artifact/relic items occuring less frequently. Someone might want to try any in a NetHack fork first...
 https://github.com/NetHack/NetHack/issues/387
 
-## 396. ### Orcish artifact vs Elves
+## 396. Orcish artifact vs Elves
 Description
 [kscheirer](https://github.com/kscheirer)
 opened [on Oct 3, 2020](https://github.com/NetHack/NetHack/issues/396#issue-714194588)
@@ -85,7 +85,7 @@ opened [on Oct 3, 2020](https://github.com/NetHack/NetHack/issues/396#issue-7141
 I've been playing orcish barbarian lately, and I really hate elves. And the game seems to generate a lot of them for me. Cleaver is ok, but I'd like an artifact weapon that worked against elves in particular. The opposite of Ocrist/Sting, can we add https://nethackwiki.com/wiki/Elfrist and make Grimtooth #name-able?
 https://github.com/NetHack/NetHack/issues/396
 
-## 448. ### Cannot pet the dog in Nethack
+## 448. Cannot pet the dog in Nethack
 Description
 [blightor](https://github.com/blightor)
 opened [on Jan 17, 2021](https://github.com/NetHack/NetHack/issues/448#issue-787698061)
@@ -97,7 +97,7 @@ When he's been a good boy I'd really like to pet him.
 :)
 https://github.com/NetHack/NetHack/issues/448
 
-## 473. ### I should be able to wear a sack on my head
+## 473. I should be able to wear a sack on my head
 [kscheirer](https://github.com/kscheirer)
 opened [on Mar 8, 2021](https://github.com/NetHack/NetHack/issues/473#issue-824810772)
 
@@ -125,7 +125,7 @@ By using the pack saddle on a steed, the player would be able to control the ite
 As an additional feature, the game could include a steed especially suitable for packing, e.g. the mule. The mule should have moderate speed when ridden (e. g. like the pony but cannot level up), but increased carrying capacity and increased tolerance to overloading. Some of the "traveller type" roles, such as Archeologist or Ranger, could get a mule with a pack saddle as the starting pet.
 https://github.com/NetHack/NetHack/issues/506
 
-## 1446: ### feature request: give feedback for occupied armour slots
+## 1446: feature request: give feedback for occupied armour slots
 [haerkaelae](https://github.com/haerkaelae)
 opened [on Sep 9, 2025](https://github.com/NetHack/NetHack/issues/1446#issue-3397838697)
 
@@ -134,7 +134,7 @@ you only get told that fact. Show what item is preventing that and
 maybe prompt for taking it off.
 https://github.com/NetHack/NetHack/issues/1446
 
-## 1452. ### Amorous demons remove your wielded weapon
+## 1452. Amorous demons remove your wielded weapon
 [Ardub23](https://github.com/Ardub23)
 opened [on Oct 13, 2025](https://github.com/NetHack/NetHack/issues/1452#issue-3508384346)
 
@@ -154,7 +154,7 @@ On one hand, potentially unwielding your weapon is a bit more trouble for the ch
 (I've drafted the code for this, but I can't compile NetHack at the moment and I don't want to make a PR of completely untested code. Let me know if it might still be helpful and I'll provide it.)
 https://github.com/NetHack/NetHack/issues/1452
 
-## 1457. ### more advanced disable arrow/dart traps
+## 1457. more advanced disable arrow/dart traps
 [ND-Zyth](https://github.com/ND-Zyth)
 opened [on Nov 7, 2025](https://github.com/NetHack/NetHack/issues/1457#issue-3599931534)
 
@@ -165,7 +165,7 @@ To permanently disable the trap and secure its ammunition, you must locate and d
 The projectiles are embedded in the walls. After the first trigger OR if the player applied clairvoyance, the location of all the projectiles are revealed to the player, but they cannot be obtained by kicking(or any similar method). Digging at the wall via pick-axe would work. Otherwise, the player would need to disarm the trap in the wall(by pressing u and then a direction), in which case the weapons would still be triggered if disarming fails.
 https://github.com/NetHack/NetHack/issues/1457
 
-## 1429. ### Deterministic Progressive Arti Wishing
+## 1429. Deterministic Progressive Arti Wishing
 [chappg](https://github.com/chappg)
 opened [on Jul 24, 2025](https://github.com/NetHack/NetHack/issues/1429#issue-3260473729)
 
@@ -178,7 +178,7 @@ My recent example: I received Sting, Ogresmasher, and Trollsbane as sacrifice gi
 Demo's suggested resolution in the chat was to rework artifact wishing: "deterministic progressive arti wishing with reasonable blacklists plays so much better than vanilla behaviors".
 https://github.com/NetHack/NetHack/issues/1429
 
-## 1463. ### fixinv false plus #adjust
+## 1463. fixinv false plus #adjust
 [globalshrug](https://github.com/globalshrug)
 opened [on Nov 27, 2025](https://github.com/NetHack/NetHack/issues/1463#issue-3670242316)
 
@@ -187,7 +187,7 @@ Right now, with fixinv set to false ("don't keep/fix inventory letters"), #adjus
 I like #fixinv off because when picking up items, I can just hit abcdefgh to select items I'm picking up, and my inventory more or less follows abcdefgh... sequentially, as its inventory slots with some exceptions. It's way faster than reading each letter and hitting it. So the "abcdefgh" model when applied to items in the inventory seems fine to me, except for when I come across an object I really want to fix - like a bag, or a specific weapon. At that point #adjust should let me assign that item to a letter, and I would even say that when something is assigned a letter through #adjust it should then behave as though #fixinv is true for that item.
 https://github.com/NetHack/NetHack/issues/1463
 
-## 1464. ### paranoid_confirmation for pacifists
+## 1464. paranoid_confirmation for pacifists
 [Tomsod](https://github.com/Tomsod)
 opened [on Nov 29, 2025](https://github.com/NetHack/NetHack/issues/1464#issue-3676566526)
 
@@ -196,7 +196,7 @@ opened [on Nov 29, 2025](https://github.com/NetHack/NetHack/issues/1464#issue-36
 There's already a paranoid option for attacking peaceful monsters, so extending it to hostiles (with another option of course) shouldn't be that hard. Some variants already have it, e.g. xNetHack auto-enables said warning for pacifists after turn 100, but I think that would be both more complex to implement and less versatile (e.g. weaponless wizards could also want such a prompt).
 https://github.com/NetHack/NetHack/issues/1464
 
-## 1487. ### vt_tiledata in non-tty interfaces
+## 1487. vt_tiledata in non-tty interfaces
 [nafai](https://github.com/nafai)
 opened [on Feb 9, 2026](https://github.com/NetHack/NetHack/issues/1487#issue-3918635439)
 
@@ -207,7 +207,7 @@ The idea being, that I can stream to Twitch or something, and have some explanat
 So of course I tried turning on vt_tiledata, just to realize that it's only supported in windowtype:tty. Now please correct me if I'm wrong, but I'm pretty sure vt_tiledata's control codes wouldn't conflict with windowtype:curses. I know it's a niche use case, but I figured it's worth asking about anyway. It could also potentially help improve other tile rendering clients by allowing them to have permanent inventory and more status messages.
 https://github.com/NetHack/NetHack/issues/1487
 
-## 1556. ### Make intelligent monsters use Amulets of Flying
+## 1556.Make intelligent monsters use Amulets of Flying
 [youbo0](https://github.com/youbo0)
 opened [on May 27, 2026](https://github.com/NetHack/NetHack/issues/1556#issue-4536914586)
 

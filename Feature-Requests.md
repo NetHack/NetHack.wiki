@@ -97,4 +97,18 @@ When he's been a good boy I'd really like to pet him.
 :)
 https://github.com/NetHack/NetHack/issues/448
 
+473. ### I should be able to wear a sack on my head
+[kscheirer](https://github.com/kscheirer)
+opened [on Mar 8, 2021](https://github.com/NetHack/NetHack/issues/473#issue-824810772)
+
+Allow a sack to be worn
+
+* Cloth, 0 AC
+* Blind when worn
+* Could go over a helmet, so its a wearable like blindfold or towel?
+* Could be worn as helmet slot?
+* Must be empty to be worn?
+It seems like something I should be able to do, and provides another use for common sacks. Another source of at-will blindness is handy.
+https://github.com/NetHack/NetHack/issues/473
+
 

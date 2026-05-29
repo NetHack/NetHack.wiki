@@ -178,3 +178,12 @@ My recent example: I received Sting, Ogresmasher, and Trollsbane as sacrifice gi
 Demo's suggested resolution in the chat was to rework artifact wishing: "deterministic progressive arti wishing with reasonable blacklists plays so much better than vanilla behaviors".
 https://github.com/NetHack/NetHack/issues/1429
 
+## 1464. ### paranoid_confirmation for pacifists
+[Tomsod](https://github.com/Tomsod)
+opened [on Nov 29, 2025](https://github.com/NetHack/NetHack/issues/1464#issue-3676566526)
+
+3.7 seems to be more forgiving towards player typos with the new paranoid_confirmation options for walking into traps or liquids. After wasting yet another promising pacifist game through bump-killing a lichen, I strongly feel that an option to confirm all bump-attacks would be a good continuation of this trend.
+
+There's already a paranoid option for attacking peaceful monsters, so extending it to hostiles (with another option of course) shouldn't be that hard. Some variants already have it, e.g. xNetHack auto-enables said warning for pacifists after turn 100, but I think that would be both more complex to implement and less versatile (e.g. weaponless wizards could also want such a prompt).
+https://github.com/NetHack/NetHack/issues/1464
+

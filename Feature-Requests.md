@@ -36,3 +36,17 @@ I'll make it optional, off by default. My lost code didn't account for hallucina
 Any thoughts?
 https://github.com/NetHack/NetHack/issues/310
 
+359. ### Rename the Scroll of Genocide to something else
+[webbedspace](https://github.com/webbedspace)
+opened [on Jun 11, 2020](https://github.com/NetHack/NetHack/issues/359#issue-637110008)
+
+This choice of word has existed in the game for decades, since Jay Fenlason's Hack 1.0 circa 1985, and gone essentially entirely unquestioned. It was never a good or ethical name, and it should never have been chosen. Genocide is not and never was a distant historical nightmare: it is happening now, throughout the world, in Myanmar, in India, in China, in the United States, in my home of Australia, and many other nations I could list. It is not "merely" systemic and deliberate mass-murder, as this game object depicts, but state-enacted systemic destruction, neglect and suppression of entire schools of culture, science, literature, truth, of everything that makes us human. It is a crime against all humanity, and should never be presented as a tool, or a toy, in any game or narrative setting, fantasy or otherwise.
+
+I'm not bothering to suggest that the scroll's effect itself be removed, as I believe the scroll represents genocide in such a reductionist, sickeningly absurd fashion that it otherwise wouldn't be legible as genocide without the word itself providing a forced preconception - and also because I believe the weight of unthinking historical inertial will act against such a request. I also don't care what alternative name you choose – though I'll remark that since this scroll very specifically affects classes of monsters, and there are many scrolls of the form " monster", something like "delete class" or "erase class" could come to mind.
+
+I (Leon Arnott) am not new to NetHack or its codebase, and have made very minor contributions throughout the 00's that have merited my name's listing in the Guidebook, so rest assured this is not a request made by a genuine outsider with no visible good faith.
+
+Finally, I would like to pre-emptively respond to the anticipated response that NetHack is a game replete with criminal and disgusting acts presented humorously, juxtaposed with the player's own frequent comical demise. Yes, I am aware of the game's overall tone, but in my eyes if you can't see the vast chasm of weight and importance separating cannibalism, non-consensual sex, animal cruelty, and so forth from the act of genocide, then I deeply question your sincere motivation to developing and stewarding an entertainment product for humans.
+https://github.com/NetHack/NetHack/issues/359
+
+

@@ -197,7 +197,6 @@ There's already a paranoid option for attacking peaceful monsters, so extending 
 https://github.com/NetHack/NetHack/issues/1464
 
 ## 1487. ### vt_tiledata in non-tty interfaces
-Description
 [nafai](https://github.com/nafai)
 opened [on Feb 9, 2026](https://github.com/NetHack/NetHack/issues/1487#issue-3918635439)
 
@@ -207,8 +206,6 @@ The idea being, that I can stream to Twitch or something, and have some explanat
 
 So of course I tried turning on vt_tiledata, just to realize that it's only supported in windowtype:tty. Now please correct me if I'm wrong, but I'm pretty sure vt_tiledata's control codes wouldn't conflict with windowtype:curses. I know it's a niche use case, but I figured it's worth asking about anyway. It could also potentially help improve other tile rendering clients by allowing them to have permanent inventory and more status messages.
 https://github.com/NetHack/NetHack/issues/1487
-
-
 
 ## 1556. ### Make intelligent monsters use Amulets of Flying
 [youbo0](https://github.com/youbo0)

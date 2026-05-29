@@ -125,4 +125,13 @@ By using the pack saddle on a steed, the player would be able to control the ite
 As an additional feature, the game could include a steed especially suitable for packing, e.g. the mule. The mule should have moderate speed when ridden (e. g. like the pony but cannot level up), but increased carrying capacity and increased tolerance to overloading. Some of the "traveller type" roles, such as Archeologist or Ranger, could get a mule with a pack saddle as the starting pet.
 https://github.com/NetHack/NetHack/issues/506
 
+1446: ### feature request: give feedback for occupied armour slots
+[haerkaelae](https://github.com/haerkaelae)
+opened [on Sep 9, 2025](https://github.com/NetHack/NetHack/issues/1446#issue-3397838697)
+
+When you try to wear something of the same type you're already wearing,
+you only get told that fact. Show what item is preventing that and
+maybe prompt for taking it off.
+https://github.com/NetHack/NetHack/issues/1446
+
 

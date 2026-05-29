@@ -85,4 +85,16 @@ opened [on Oct 3, 2020](https://github.com/NetHack/NetHack/issues/396#issue-7141
 I've been playing orcish barbarian lately, and I really hate elves. And the game seems to generate a lot of them for me. Cleaver is ok, but I'd like an artifact weapon that worked against elves in particular. The opposite of Ocrist/Sting, can we add https://nethackwiki.com/wiki/Elfrist and make Grimtooth #name-able?
 https://github.com/NetHack/NetHack/issues/396
 
+448. ### Cannot pet the dog in Nethack
+Description
+[blightor](https://github.com/blightor)
+opened [on Jan 17, 2021](https://github.com/NetHack/NetHack/issues/448#issue-787698061)
+
+#chating to my dog just doesn't seem anywhere near as pleasurable as petting my dog.
+
+When he's been a good boy I'd really like to pet him.
+
+:)
+https://github.com/NetHack/NetHack/issues/448
+
 

@@ -1,11 +1,11 @@
-146. ### Suggestion for Medusa
+## 146. ### Suggestion for Medusa
 [Xaleth](https://github.com/Xaleth)
  opened [on Oct 19, 2018](https://github.com/NetHack/NetHack/issues/146#issue-371942443)
 
 Since Medusa is said to be a Gorgon, she is a winged creature with venomous snakes crawling in her head. I don't think NetHack has that, so I suggest that there be water mocassins on her head and around her (she can be bald if water mocassins are genocided and the game produces a message saying "You have a strange feeling that Medusa doesn't look right." or something like that). Also she can be a flying creature like crows and/or ravens on the same level.
 https://github.com/NetHack/NetHack/issues/146
 
-208. ### autosave (and quit) each N turns.
+## 208. ### autosave (and quit) each N turns.
 [ostrosablin](https://github.com/ostrosablin)
 opened [on Aug 6, 2019](https://github.com/NetHack/NetHack/issues/208#issue-477273562)
 
@@ -14,7 +14,7 @@ I propose to add a new option with a parameter, such as:
 Probably, the most logical and simple way to implement this is as a countdown timer. When game is launched, autosave option value becomes a turn countdown until save-and-quit. Then, when turn countdown reaches 0 - game waits for a safe opportunity to save (that is, when game is not mid-turn and saving won't cancel an important prompt) and then automatically does save-and-quit. Such feature won't require any changes to save format and would be very useful.
 https://github.com/NetHack/NetHack/issues/208
 
-296. ### Wishable Non-Artifact Permalight
+## 296. ### Wishable Non-Artifact Permalight
 [Vivit-R](https://github.com/Vivit-R)
 opened [on Feb 4, 2020](https://github.com/NetHack/NetHack/issues/296#issue-560124619)
 
@@ -23,7 +23,7 @@ Currently, the only forms of permanent light are magic lamps and Sunsword. As a 
 IMO, SlashEM's magic candle is a very elegant solution. Perhaps add that?
 https://github.com/NetHack/NetHack/issues/296
 
-310. ### Add Weight column to inventory screen
+## 310. ### Add Weight column to inventory screen
 [koolraap](https://github.com/koolraap)
 opened [on Mar 1, 2020](https://github.com/NetHack/NetHack/issues/310#issue-573532920)
 
@@ -36,7 +36,7 @@ I'll make it optional, off by default. My lost code didn't account for hallucina
 Any thoughts?
 https://github.com/NetHack/NetHack/issues/310
 
-359. ### Rename the Scroll of Genocide to something else
+## 359. ### Rename the Scroll of Genocide to something else
 [webbedspace](https://github.com/webbedspace)
 opened [on Jun 11, 2020](https://github.com/NetHack/NetHack/issues/359#issue-637110008)
 
@@ -49,7 +49,7 @@ I (Leon Arnott) am not new to NetHack or its codebase, and have made very minor 
 Finally, I would like to pre-emptively respond to the anticipated response that NetHack is a game replete with criminal and disgusting acts presented humorously, juxtaposed with the player's own frequent comical demise. Yes, I am aware of the game's overall tone, but in my eyes if you can't see the vast chasm of weight and importance separating cannibalism, non-consensual sex, animal cruelty, and so forth from the act of genocide, then I deeply question your sincere motivation to developing and stewarding an entertainment product for humans.
 https://github.com/NetHack/NetHack/issues/359
 
-387. ### other most popular unique/artifact/relic items (often unnamed or multi-word names?)
+## 387. ### other most popular unique/artifact/relic items (often unnamed or multi-word names?)
 [dchmelik](https://github.com/dchmelik)
 opened [on Sep 7, 2020](https://github.com/NetHack/NetHack/issues/387#issue-694974183)
 
@@ -77,7 +77,7 @@ Here are some comments, top such search results (the Celtic/British one I read i
 Of course, if this is considered (otherwise, close ticket) it'd have to be without unbalancing NetHack, including without making artifacts more common, probably resulting in some people being disappointed about one or another individual (favourite/most-used) unique/artifact/relic items occuring less frequently. Someone might want to try any in a NetHack fork first...
 https://github.com/NetHack/NetHack/issues/387
 
-396. ### Orcish artifact vs Elves
+## 396. ### Orcish artifact vs Elves
 Description
 [kscheirer](https://github.com/kscheirer)
 opened [on Oct 3, 2020](https://github.com/NetHack/NetHack/issues/396#issue-714194588)
@@ -85,7 +85,7 @@ opened [on Oct 3, 2020](https://github.com/NetHack/NetHack/issues/396#issue-7141
 I've been playing orcish barbarian lately, and I really hate elves. And the game seems to generate a lot of them for me. Cleaver is ok, but I'd like an artifact weapon that worked against elves in particular. The opposite of Ocrist/Sting, can we add https://nethackwiki.com/wiki/Elfrist and make Grimtooth #name-able?
 https://github.com/NetHack/NetHack/issues/396
 
-448. ### Cannot pet the dog in Nethack
+## 448. ### Cannot pet the dog in Nethack
 Description
 [blightor](https://github.com/blightor)
 opened [on Jan 17, 2021](https://github.com/NetHack/NetHack/issues/448#issue-787698061)
@@ -97,7 +97,7 @@ When he's been a good boy I'd really like to pet him.
 :)
 https://github.com/NetHack/NetHack/issues/448
 
-473. ### I should be able to wear a sack on my head
+## 473. ### I should be able to wear a sack on my head
 [kscheirer](https://github.com/kscheirer)
 opened [on Mar 8, 2021](https://github.com/NetHack/NetHack/issues/473#issue-824810772)
 
@@ -111,7 +111,7 @@ Allow a sack to be worn
 It seems like something I should be able to do, and provides another use for common sacks. Another source of at-will blindness is handy.
 https://github.com/NetHack/NetHack/issues/473
 
-506. Pack saddle and pack animal
+## 506. Pack saddle and pack animal
 Description
 [odisseus](https://github.com/odisseus)
 opened [on May 8, 2021](https://github.com/NetHack/NetHack/issues/506#issue-880818276)
@@ -125,7 +125,7 @@ By using the pack saddle on a steed, the player would be able to control the ite
 As an additional feature, the game could include a steed especially suitable for packing, e.g. the mule. The mule should have moderate speed when ridden (e. g. like the pony but cannot level up), but increased carrying capacity and increased tolerance to overloading. Some of the "traveller type" roles, such as Archeologist or Ranger, could get a mule with a pack saddle as the starting pet.
 https://github.com/NetHack/NetHack/issues/506
 
-1446: ### feature request: give feedback for occupied armour slots
+## 1446: ### feature request: give feedback for occupied armour slots
 [haerkaelae](https://github.com/haerkaelae)
 opened [on Sep 9, 2025](https://github.com/NetHack/NetHack/issues/1446#issue-3397838697)
 
@@ -134,7 +134,7 @@ you only get told that fact. Show what item is preventing that and
 maybe prompt for taking it off.
 https://github.com/NetHack/NetHack/issues/1446
 
-1452. ### Amorous demons remove your wielded weapon
+## 1452. ### Amorous demons remove your wielded weapon
 [Ardub23](https://github.com/Ardub23)
 opened [on Oct 13, 2025](https://github.com/NetHack/NetHack/issues/1452#issue-3508384346)
 

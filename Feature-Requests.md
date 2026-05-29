@@ -125,6 +125,19 @@ By using the pack saddle on a steed, the player would be able to control the ite
 As an additional feature, the game could include a steed especially suitable for packing, e.g. the mule. The mule should have moderate speed when ridden (e. g. like the pony but cannot level up), but increased carrying capacity and increased tolerance to overloading. Some of the "traveller type" roles, such as Archeologist or Ranger, could get a mule with a pack saddle as the starting pet.
 https://github.com/NetHack/NetHack/issues/506
 
+## 1429. Deterministic Progressive Arti Wishing
+[chappg](https://github.com/chappg)
+opened [on Jul 24, 2025](https://github.com/NetHack/NetHack/issues/1429#issue-3260473729)
+
+Posting after a discussion on #hardfought.
+
+3.7 introduces nerfs to artifact sacrificing and wands of wishing. Either nerf in isolation has limited effect on overall balance, but together they throw off the balance of obtaining the better artifact weapons on an ascension run.
+
+My recent example: I received Sting, Ogresmasher, and Trollsbane as sacrifice gifts. I then used two wishes for Grayswandir, unsuccessfully. The lack of surplus wishes from the Castle means this is much more difficult to remediate and leads to frustration in 3.7.
+
+Demo's suggested resolution in the chat was to rework artifact wishing: "deterministic progressive arti wishing with reasonable blacklists plays so much better than vanilla behaviors".
+https://github.com/NetHack/NetHack/issues/1429
+
 ## 1446: feature request: give feedback for occupied armour slots
 [haerkaelae](https://github.com/haerkaelae)
 opened [on Sep 9, 2025](https://github.com/NetHack/NetHack/issues/1446#issue-3397838697)
@@ -164,19 +177,6 @@ To permanently disable the trap and secure its ammunition, you must locate and d
 
 The projectiles are embedded in the walls. After the first trigger OR if the player applied clairvoyance, the location of all the projectiles are revealed to the player, but they cannot be obtained by kicking(or any similar method). Digging at the wall via pick-axe would work. Otherwise, the player would need to disarm the trap in the wall(by pressing u and then a direction), in which case the weapons would still be triggered if disarming fails.
 https://github.com/NetHack/NetHack/issues/1457
-
-## 1429. Deterministic Progressive Arti Wishing
-[chappg](https://github.com/chappg)
-opened [on Jul 24, 2025](https://github.com/NetHack/NetHack/issues/1429#issue-3260473729)
-
-Posting after a discussion on #hardfought.
-
-3.7 introduces nerfs to artifact sacrificing and wands of wishing. Either nerf in isolation has limited effect on overall balance, but together they throw off the balance of obtaining the better artifact weapons on an ascension run.
-
-My recent example: I received Sting, Ogresmasher, and Trollsbane as sacrifice gifts. I then used two wishes for Grayswandir, unsuccessfully. The lack of surplus wishes from the Castle means this is much more difficult to remediate and leads to frustration in 3.7.
-
-Demo's suggested resolution in the chat was to rework artifact wishing: "deterministic progressive arti wishing with reasonable blacklists plays so much better than vanilla behaviors".
-https://github.com/NetHack/NetHack/issues/1429
 
 ## 1463. fixinv false plus #adjust
 [globalshrug](https://github.com/globalshrug)

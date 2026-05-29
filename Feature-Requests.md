@@ -23,3 +23,16 @@ Currently, the only forms of permanent light are magic lamps and Sunsword. As a 
 IMO, SlashEM's magic candle is a very elegant solution. Perhaps add that?
 https://github.com/NetHack/NetHack/issues/296
 
+310. ### Add Weight column to inventory screen
+[koolraap](https://github.com/koolraap)
+opened [on Mar 1, 2020](https://github.com/NetHack/NetHack/issues/310#issue-573532920)
+
+I'd like to add an option to have a weight column on the inventory screen. I implemented this ages ago in a long-lost branch, I'm happy to do so again if the PR will get accepted.
+
+My rationale is it's nuts not knowing what weighs what, your character must know, why not have some hints? Especially when encumbered, it'd be nice knowing which suit of armor weighs the most.
+
+I'll make it optional, off by default. My lost code didn't account for hallucination, I guess it should.
+
+Any thoughts?
+https://github.com/NetHack/NetHack/issues/310
+

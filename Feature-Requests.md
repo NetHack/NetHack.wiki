@@ -111,4 +111,18 @@ Allow a sack to be worn
 It seems like something I should be able to do, and provides another use for common sacks. Another source of at-will blindness is handy.
 https://github.com/NetHack/NetHack/issues/473
 
+506. Pack saddle and pack animal
+Description
+[odisseus](https://github.com/odisseus)
+opened [on May 8, 2021](https://github.com/NetHack/NetHack/issues/506#issue-880818276)
+
+Here's an idea for a new feature.
+
+The [pack saddle](https://en.wikipedia.org/wiki/Pack_saddle) should be a special container that can be applied to a rideable pet in place of the normal saddle. When not attached to a steed, it should behave like an ordinary sack, except its weight should be like that of a saddle.
+
+By using the pack saddle on a steed, the player would be able to control the items that his pet carries; in particular, it should be possible to load items that the pet wouldn't pick up otherwise (e. g. cursed ones). Overloading the pack animal should reduce its speed, and also abuse its tameness every few turns.
+
+As an additional feature, the game could include a steed especially suitable for packing, e.g. the mule. The mule should have moderate speed when ridden (e. g. like the pony but cannot level up), but increased carrying capacity and increased tolerance to overloading. Some of the "traveller type" roles, such as Archeologist or Ranger, could get a mule with a pack saddle as the starting pet.
+https://github.com/NetHack/NetHack/issues/506
+
 

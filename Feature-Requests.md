@@ -154,3 +154,15 @@ On one hand, potentially unwielding your weapon is a bit more trouble for the ch
 (I've drafted the code for this, but I can't compile NetHack at the moment and I don't want to make a PR of completely untested code. Let me know if it might still be helpful and I'll provide it.)
 https://github.com/NetHack/NetHack/issues/1452
 
+## 1457. ### more advanced disable arrow/dart traps
+[ND-Zyth](https://github.com/ND-Zyth)
+opened [on Nov 7, 2025](https://github.com/NetHack/NetHack/issues/1457#issue-3599931534)
+
+Use the #untrap command on the trigger plate. This will only disable the trigger mechanism. The trap will reset itself after a certain number of turns (500 − rand(500)) (if the ammunition depot is not disarmed), or if a new ammunition depot is linked to it.
+
+To permanently disable the trap and secure its ammunition, you must locate and disarm the ammunition depot, which is located elsewhere on the same dungeon level(in a wall). Successfully untrapping the depot will yield a large supply of projectiles. Simply triggering the trap repeatedly will eventually deplete the depot, but this is dangerous and yields fewer projectiles on average.
+
+The projectiles are embedded in the walls. After the first trigger OR if the player applied clairvoyance, the location of all the projectiles are revealed to the player, but they cannot be obtained by kicking(or any similar method). Digging at the wall via pick-axe would work. Otherwise, the player would need to disarm the trap in the wall(by pressing u and then a direction), in which case the weapons would still be triggered if disarming fails.
+https://github.com/NetHack/NetHack/issues/1457
+
+

@@ -77,4 +77,12 @@ Here are some comments, top such search results (the Celtic/British one I read i
 Of course, if this is considered (otherwise, close ticket) it'd have to be without unbalancing NetHack, including without making artifacts more common, probably resulting in some people being disappointed about one or another individual (favourite/most-used) unique/artifact/relic items occuring less frequently. Someone might want to try any in a NetHack fork first...
 https://github.com/NetHack/NetHack/issues/387
 
+396. ### Orcish artifact vs Elves
+Description
+[kscheirer](https://github.com/kscheirer)
+opened [on Oct 3, 2020](https://github.com/NetHack/NetHack/issues/396#issue-714194588)
+
+I've been playing orcish barbarian lately, and I really hate elves. And the game seems to generate a lot of them for me. Cleaver is ok, but I'd like an artifact weapon that worked against elves in particular. The opposite of Ocrist/Sting, can we add https://nethackwiki.com/wiki/Elfrist and make Grimtooth #name-able?
+https://github.com/NetHack/NetHack/issues/396
+
 

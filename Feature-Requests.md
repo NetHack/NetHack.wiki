@@ -187,8 +187,6 @@ Right now, with fixinv set to false ("don't keep/fix inventory letters"), #adjus
 I like #fixinv off because when picking up items, I can just hit abcdefgh to select items I'm picking up, and my inventory more or less follows abcdefgh... sequentially, as its inventory slots with some exceptions. It's way faster than reading each letter and hitting it. So the "abcdefgh" model when applied to items in the inventory seems fine to me, except for when I come across an object I really want to fix - like a bag, or a specific weapon. At that point #adjust should let me assign that item to a letter, and I would even say that when something is assigned a letter through #adjust it should then behave as though #fixinv is true for that item.
 https://github.com/NetHack/NetHack/issues/1463
 
-
-
 ## 1464. ### paranoid_confirmation for pacifists
 [Tomsod](https://github.com/Tomsod)
 opened [on Nov 29, 2025](https://github.com/NetHack/NetHack/issues/1464#issue-3676566526)
@@ -197,4 +195,26 @@ opened [on Nov 29, 2025](https://github.com/NetHack/NetHack/issues/1464#issue-36
 
 There's already a paranoid option for attacking peaceful monsters, so extending it to hostiles (with another option of course) shouldn't be that hard. Some variants already have it, e.g. xNetHack auto-enables said warning for pacifists after turn 100, but I think that would be both more complex to implement and less versatile (e.g. weaponless wizards could also want such a prompt).
 https://github.com/NetHack/NetHack/issues/1464
+
+## 1487. ### vt_tiledata in non-tty interfaces
+Description
+[nafai](https://github.com/nafai)
+opened [on Feb 9, 2026](https://github.com/NetHack/NetHack/issues/1487#issue-3918635439)
+
+I usually play on public servers with the Curses interface. I've also been working on a collection of scripts that will scrape the text buffer. It can parse combinations of colour (by escape sequence) and symbol to write out what the characters on my screen could be.
+
+The idea being, that I can stream to Twitch or something, and have some explanatory tips describing what's on screen, so it's friendlier to people unfamiliar with the game to identify what's going on, and so I don't have to split my focus so much explaining what everything is. There are inherent limitations to my scripts-- notably, avoiding parsing of text outside of the map region is pretty hard, and dealing with ambiguous colour+symbol combinations. Is that purple h a dwarf lord, or is it a mind flayer? Even worse if I wanted to include things like tools and weapons.
+
+So of course I tried turning on vt_tiledata, just to realize that it's only supported in windowtype:tty. Now please correct me if I'm wrong, but I'm pretty sure vt_tiledata's control codes wouldn't conflict with windowtype:curses. I know it's a niche use case, but I figured it's worth asking about anyway. It could also potentially help improve other tile rendering clients by allowing them to have permanent inventory and more status messages.
+https://github.com/NetHack/NetHack/issues/1487
+
+
+
+## 1556. ### Make intelligent monsters use Amulets of Flying
+[youbo0](https://github.com/youbo0)
+opened [on May 27, 2026](https://github.com/NetHack/NetHack/issues/1556#issue-4536914586)
+
+The Amulet of Flying is beneficial to monsters, protecting them from several traps and letting them bypass dangerous terrain on their way to murder the hero. It would also be an interesting option for steeds.
+While monsters should value it less than Reflection or Life-Saving (like the Amulet of Guarding currently is), they shouldn't be ignoring Amulets of Flying as worthless trash.
+https://github.com/NetHack/NetHack/issues/1556
 
